@@ -1,47 +1,62 @@
-안녕하세요. React/ReactNative를 좋아하는 신입 프론트엔드 개발자입니다.
+## 안녕하세요, 프론트엔드 개발자 최현성입니다. 👋
 
-### Career
+React와 TypeScript를 주로 사용하며, 웹과 모바일 애플리케이션을 개발합니다.
 
-- FanPlus (REVIBIO): Front-End developer (25.03.04 ~)
+개발에 있어 소통을 가장 중요하게 생각합니다.\
+다양한 직군과 맞닿아 있는 프론트엔드 개발자가 직군 간의 원활한 소통을 이끌어야 한다고 생각합니다.
 
-### Edutation
+DX를 고려한 코드 작성에 관심이 많고, AI를 활용해 개발 생산성을 높이기 위한 다양한 시도를 하고 있습니다.
 
-- Kwangwoon Univ: Information Convergence (22.03.02 ~ 휴학)
+취미로는 관심 있는 분야의 서비스를 직접 만들고 운영합니다.
 
-### **Tech stack**
+[Portfolio](https://nararia03.dev/) · [Blog](https://velog.io/@hyeonseong0305)
 
-**Front-End**
+### Experience
 
-- `HTML`, `CSS`, `JS`, `TS`
-- `React`, `React Native`, `Next.js`, `Expo`
-- `Jotai`, `Zustand`, `Tanstack-query`
-- `Styled-components`, `Tailwind CSS`
+**리비바이오 (REVIBIO)**
 
-**Now Studing**
+- `2026.08 ~ Present` Frontend Team Lead · FanPlus, Timespread
+- `2025.03 ~ 2026.08` Frontend Engineer · FanPlus
 
-> TDD에 흥미를 느껴 학습 중입니다.
+**광운대학교 정보융합학부**
 
-- `Jest`, `Vitest`, `React Testing Library`, `Storybook`
+- `2022.03 ~` 휴학 중
 
-**ETC**
+### Tech Stack
 
-> 취미 정도로 사용해본 기술입니다.
-
-- `FastAPI`, `Express`, `Docker`, `NginX`, `PM2`, `WebSocket`, `WebRTC`, `Three.js`, `Pixi.js`
+- **Frontend** — TypeScript, React, Next.js, React Native, Expo
+- **State Management** — TanStack Query, Zustand, Jotai
+- **UI & Styling** — Tailwind CSS, shadcn/ui, styled-components
+- **Others** — NestJS, PostgreSQL, Docker, Cloudflare, GitHub Actions
 
 ### Projects
 
-| Title                                                                                                                                                                  | Timeline            | Type | Description                                                                     | Tech Stack                                                                                                                           | Code                                                                                       |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- | ---- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| **Melissa<br />[AppStore](https://apps.apple.com/kr/app/melissa/id6741430491)<br />[PlayStore](https://play.google.com/store/apps/details?id=com.melissa.melissaFE)**  | 24.12.27 - 진행중   | 팀   | 서포터 AI와 대화하면, 그림 일기를 생성해주는 앱                                 | Expo RN, TS, Axios, Tanstack-query, Styled-components                                                                                | [Github](https://github.com/team-Melissa/melissa-FE)                                       |
-| **[바다 이야기](https://oceangame.nararia03.dev)**                                                                                                                     | 24.10.07 - 24.12.11 | 팀   | 실시간 멀티플레이 해양 쓰레기 수집 플래시 게임                                  | React, Vite, TS, Zustand, React-Router, TailwindCSS, Axios, Socket.io, Pixi.js, Express, MongoDB, Redis, Docker-compose, PM2, NginX  | [GitHub](https://github.com/NARARIA03/24-team-ho1ysea.git)                                 |
-| **[화상채팅 웹앱](https://chattingroom.nararia03.dev)**                                                                                                                | 24.11.11 - 24.11.24 | 개인 | WebSocket과 WebRTC를 사용한 최대 3인 화상채팅 웹앱                              | React, Vite, TS, React-Router, TailwindCSS, Axios, Socket.io, Express, MySQL, NginX, PM2                                             | [GitHub](https://github.com/NARARIA03/WebRTC_Socket_Room)                                  |
-| **[ImageTale](https://imagetale.nararia03.dev)**                                                                                                                       | 24.05.29 - 24.11.14 | 팀   | 선택지가 존재하는 AI 인터랙티브 동화책 웹앱 (캡스톤)                            | React, Vite, TS, React-Router, Styled-components, Axios, FastAPI, Docker, NginX                                                      | [GitHub](https://github.com/NARARIA03/ImageTale)                                           |
-| **[QRFret 2024](https://concert-14fret-2024.web.app)**                                                                                                                 | 24.09.25 - 24.11.01 | 개인 | 공연 추첨 이벤트를 위한 추첨번호 발급, 셋리스트 페이지와 관리자 페이지 구현     | React, Vite, TS, React-Router, TailwindCSS, react-cookie, Firebase(Firestore, Hosting)                                               | [GitHub](https://github.com/NARARIA03/QRFret_2024)                                         |
-| **[Exofinder](https://exofinder.github.io/FrontEnd)**                                                                                                                  | 24.09.03 - 24.10.06 | 팀   | HWO 망원경 시뮬레이터 / 외계 행성계 시각화 웹앱 (NASA Space Apps Challenge)     | React, Vite, TS, Jotai, TailwindCSS, Three.js, R3F, Drei, GSAP, Axios,                                                               | [GitHub](https://github.com/NARARIA03/Exofinder_FE)                                        |
-| **I See You**                                                                                                                                                          | 24.07.07 - 24.08.06 | 팀   | GPT-4o를 활용한 시각장애인 시각 보조 음성 대화 애플리케이션 (SeSAC 해커톤 본선) | React Native, TS, React-Navigation, Async-storage, Nativewind, Axios,                                                                | [GitHub](https://github.com/NARARIA03/I-See-You-RN)                                        |
-| **[HS DEV](https://chsdev.nararia03.dev)**                                                                                                                             | 24.05.09 - 24.06.09 | 개인 | OSS 수업 개인 프로젝트(자기소개 페이지, 방명록)                                 | HTML, CSS, JS, FastAPI, NginX, Docker                                                                                                | [GitHub](https://github.com/NARARIA03/2024_OSS_Mypage)                                     |
-| **[Genshin.gg](https://genshingg.nararia03.dev)**                                                                                                                      | 24.03.15 - 24.07.30 | 개인 | 게임 원신 계정, 캐릭터 스펙 검색 웹앱                                           | React, CRA, JS, React-Router, Recoil, TailwindCSS, FastAPI, NginX, Docker                                                            | [GitHub](https://github.com/NARARIA03/Genshin.gg)                                          |
-| **CollaboraMate [AppStore](https://apps.apple.com/pl/app/collaboramate/id6477861349) [PlayStore](https://play.google.com/store/apps/details?id=com.guzicguzic&hl=ko)** | 24.01.14 - 24.02.25 | 팀   | 광운대학교 팀 프로젝트 인원 모집 애플리케이션                                   | React Native, JS, React-Navigation, Async-storage, Recoil, Firebase(Auth, Firestore, Database, CloudFunction, CloudMessage), Notifee | [Notion](https://collaboramate.notion.site/CollaboraMate-90933f328cfd4c569c0fbe19f4bdf89c) |
+#### [I.R.I.S](https://iris-wuwa.com) · [상세 소개 ↗](https://nararia03.dev/projects/iris)
+`2026.10 ~ Present` · 개인 프로젝트
 
----
+명조: 워더링 웨이브의 캐릭터 모션을 3D로 감상하고 장비와 성장 재료를 검색할 수 있는 비공식 도감
+
+`Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Three.js` `React Three Fiber` `RustFS` `Cloudflare`
+
+#### [Atlas](https://nararia03.dev/) · [상세 소개 ↗](https://nararia03.dev/projects/atlas)
+`2026.06 ~ Present` · 개인 프로젝트
+
+이력과 사이드 프로젝트, 게임 기록 등 개인적인 관심사를 한곳에 모아 관리하는 아카이브
+
+`Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `TanStack Router` `NestJS` `Prisma` `PostgreSQL`
+
+#### Melissa · [상세 소개 ↗](https://nararia03.dev/projects/melissa) · [GitHub ↗](https://github.com/team-Melissa/melissa-FE)
+`2025.01 ~ 2026.09` · 팀 프로젝트
+
+AI와 나눈 대화를 바탕으로 하루를 그림 일기로 남기는 iOS·Android 애플리케이션
+
+`React Native` `Expo` `TypeScript` `TanStack Query` `styled-components`
+
+#### [바다 이야기](https://oceangame.nararia03.dev/) · [상세 소개 ↗](https://nararia03.dev/projects/ocean-game) · [GitHub ↗](https://github.com/NARARIA03/24-team-ho1ysea)
+`2024.10 ~ 2024.12` · 팀 프로젝트
+
+여러 플레이어가 실시간으로 해양 쓰레기를 수집하는 멀티플레이 웹 게임
+
+`React` `TypeScript` `Tailwind CSS` `Pixi.js` `Socket.IO` `Express` `MongoDB` `Redis` `Docker`
+
+**[더 많은 프로젝트 보기 →](https://nararia03.dev/projects)**
