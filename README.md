@@ -29,38 +29,34 @@ DX를 고려한 코드 작성에 관심이 많고, AI를 활용해 개발 생산
 - **UI & Styling** — Tailwind CSS, shadcn/ui, styled-components
 - **Others** — NestJS, PostgreSQL, Docker, Cloudflare, GitHub Actions
 
-## Projects
+## Recent Projects
 
 ### [I.R.I.S](https://iris-wuwa.com)
 
 `2026.10 ~ Present` · 개인 프로젝트 — [상세 소개 ↗](https://nararia03.dev/projects/iris)
 
-명조: 워더링 웨이브의 캐릭터 모션을 3D로 감상하고 장비와 성장 재료를 검색할 수 있는 비공식 도감
-
-`Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Three.js` `React Three Fiber` `RustFS` `Cloudflare`
+- 명조: 워더링 웨이브의 캐릭터 모션을 3D로 감상하고 장비와 성장 재료를 검색할 수 있는 비공식 도감
+- `Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Three.js` `React Three Fiber` `RustFS` `Cloudflare`
 
 ### [Atlas](https://nararia03.dev/)
 
 `2026.06 ~ Present` · 개인 프로젝트 — [상세 소개 ↗](https://nararia03.dev/projects/atlas)
 
-이력과 사이드 프로젝트, 게임 기록 등 개인적인 관심사를 한곳에 모아 관리하는 아카이브
-
-`Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `TanStack Router` `NestJS` `Prisma` `PostgreSQL`
+- 이력과 사이드 프로젝트, 게임 기록 등 개인적인 관심사를 한곳에 모아 관리하는 아카이브
+- `Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `TanStack Router` `NestJS` `Prisma` `PostgreSQL`
 
 ### Melissa
 
 `2025.01 ~ 2026.09` · 팀 프로젝트 — [상세 소개 ↗](https://nararia03.dev/projects/melissa) · [GitHub ↗](https://github.com/team-Melissa/melissa-FE)
 
-AI와 나눈 대화를 바탕으로 하루를 그림 일기로 남기는 iOS·Android 애플리케이션
-
-`React Native` `Expo` `TypeScript` `TanStack Query` `styled-components`
+- AI와 나눈 대화를 바탕으로 하루를 그림 일기로 남기는 iOS·Android 애플리케이션
+- `React Native` `Expo` `TypeScript` `TanStack Query` `styled-components`
 
 ### [바다 이야기](https://oceangame.nararia03.dev/)
 
 `2024.10 ~ 2024.12` · 팀 프로젝트 — [상세 소개 ↗](https://nararia03.dev/projects/ocean-game) · [GitHub ↗](https://github.com/NARARIA03/24-team-ho1ysea)
 
-여러 플레이어가 실시간으로 해양 쓰레기를 수집하는 멀티플레이 웹 게임
-
-`React` `TypeScript` `Tailwind CSS` `Pixi.js` `Socket.IO` `Express` `MongoDB` `Redis` `Docker`
+- 여러 플레이어가 실시간으로 해양 쓰레기를 수집하는 멀티플레이 웹 게임
+- `React` `TypeScript` `Tailwind CSS` `Pixi.js` `Socket.IO` `Express` `MongoDB` `Redis` `Docker`
 
 **[더 많은 프로젝트 보기 →](https://nararia03.dev/projects)**
